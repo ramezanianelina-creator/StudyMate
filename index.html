@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>>StudyMate</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    
+<!-- Welcome Screen -->
+<section id="welcomeScreen" class="welcome-screen"
+    role="button"
+    tabindex="0"
+    aria-label="ورود به داشبورد StudyMate">
+<div class="welcome-visual">
+    <img
+        src="/src/assets/studymate-welcome.png"
+        alt="StudyMate study workspace"
+    >
+</div>
+    <div class="welcome-decoration decoration-one"></div>
+    <div class="welcome-decoration decoration-two"></div>
+    <div class="welcome-decoration decoration-three"></div>
+
+    <div class="welcome-top">
+        <div class="welcome-brand">
+            <span class="welcome-brand-icon">S</span>
+            <span>StudyMate</span>
+        </div>
+
+        <span class="welcome-version">YOUR SMART STUDY SPACE</span>
+    </div>
+
+    <div class="welcome-content">
+
+        <div class="welcome-small-title">
+            <span></span>
+            A BETTER WAY TO STUDY
+        </div>
+
+        <h1>
+            Make your time
+            <span>meaningful.</span>
+        </h1>
+
+        <p class="welcome-description">
+            هر هدف بزرگی با یک برنامه‌ریزی هوشمندانه شروع می‌شود.
+            <br>
+            آماده‌ای مسیر موفقیتت را شروع کنی؟
+        </p>
+
+        <div class="welcome-features">
+            <div class="welcome-feature">
+                <span>01</span>
+                <p>برنامه‌ریزی هوشمند</p>
+            </div>
+
+            <div class="welcome-feature">
+                <span>02</span>
+                <p>مدیریت زمان</p>
+            </div>
+
+            <div class="welcome-feature">
+                <span>03</span>
+                <p>تمرکز و پیشرفت</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="welcome-bottom">
+        <span class="welcome-hint">
+            <span class="hint-line"></span>
+            CLICK ANYWHERE TO EXPLORE
+        </span>
+
+        <span class="welcome-arrow">↘</span>
+
+        <span class="welcome-footer-text">
+            PLAN BETTER. STUDY SMARTER.
+        </span>
+    </div>
+
+</section>
+
+<header class="header">
+    <div class="brand">
+        <div class="brand-icon"><img src="/src/assets/notebook-svgrepo-com.svg" alt=""></div>
+        <div>
+            <h2>StudyMate</h2>
+            <small>دستیار هوشمند مطالعه</small>
+        </div>
+    </div>
+
+    <nav class="nav">
+        <button class="nav-btn active" data-page="dashboard">داشبورد</button>
+        <button class="nav-btn" data-page="planner">برنامه‌ریزی</button>
+        <button class="nav-btn" data-page="schedule">برنامه من</button>
+        <button class="nav-btn" data-page="calendar">تقویم مطالعه</button>
+        <button class="nav-btn" data-page="tasks">فهرست وظایف</button>
+        <button class="nav-btn" data-page="chat">مشاور هوشمند</button>
+        <a class="nav-library-link" href="library.html">کتابخانه مطالعه</a>
+    </nav>
+
+    <div class="profile" id="profileArea">
+
+    <a href="/loginregister/public/index.html"
+       class="login-btn"
+       id="loginButton">
+        ورود و ثبت نام
+    </a>
+
+    <div class="user-profile" id="userProfile" hidden>
+
+    <span class="header-user-name" id="headerUserName"></span>
+
+    <button class="avatar-btn" id="avatarButton"
+            type="button"
+            aria-label="نمایش پروفایل کاربر"
+            aria-expanded="false">
+        <span id="avatarLetter">U</span>
+    </button>
+
+    <div class="profile-menu" id="profileMenu" hidden>
+
+        <div class="profile-info">
+            <strong id="profileName">کاربر</strong>
+            <small id="profileEmail"></small>
+        </div>
+
+        <div class="profile-divider"></div>
+
+        <button type="button" class="logout-btn" id="logoutButton">
+            خروج از حساب
+        </button>
+
+    </div>
+</div>
+
+</div>
+</header>
+
+<main class="container">
+
+    <!-- Dashboard -->
+    <section class="page active" id="dashboard">
+
+        <div class="welcome">
+            <div>
+                <span class="eyebrow">مدیریت هوشمند زمان</span>
+                <h1 dir="rtl">برای موفقیت، هوشمندانه برنامه‌ریزی کن! </h1>
+                <p dir="rtl">زمانت را مدیریت کن و قدم به قدم به اهدافت نزدیک شو.</p>
+                <button class="primary-btn" data-action="show-planner">
+    ساخت برنامه مطالعاتی
+</button>
+            </div>
+            <div class="welcome-icon"><img src="/src/assets/desk.svg" alt="" style ></div>
+        </div>
+
+        
+<div class="stats">
+
+    <!-- Study Time -->
+    <div class="stat-card study-time-card">
+
+    <div class="study-progress-layout">
+
+        <!-- Circular Progress -->
+        <div class="study-progress-ring">
+            <svg viewBox="0 0 120 120">
+                <defs>
+                    <linearGradient id="studyProgressGradient"
+                        x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#DDAEAD"/>
+                        <stop offset="100%" stop-color="#713B4B"/>
+                    </linearGradient>
+                </defs>
+
+                <circle
+                    class="progress-track"
+                    cx="60"
+                    cy="60"
+                    r="48">
+                </circle>
+
+                <circle
+                    class="progress-value"
+                    id="studyProgressCircle"
+                    cx="60"
+                    cy="60"
+                    r="48">
+                </circle>
+            </svg>
+
+            <div class="study-progress-center">
+                <strong id="studyProgressPercent">0%</strong>
+                <small>Progress</small>
+            </div>
+        </div>
+
+        
+<!-- Study Information -->
+<div class="study-progress-info">
+
+    <div class="stat-top">
+        <div class="stat-icon">📖</div>
+        <span class="stat-label">TODAY</span>
+    </div>
+
+    <p>زمان مطالعه امروز</p>
+
+    <h2 id="totalStudy" dir="rtl">۰ دقیقه</h2>
+
+    <small>زمان مطالعه ثبت‌شده</small>
+
+</div>
+
+    </div>
+</div>
+
+    <!-- Completed Sessions -->
+    <div class="stat-card completed-stat">
+        <div class="stat-top">
+            <div class="stat-icon">✓</div>
+            <span class="stat-label">COMPLETED</span>
+        </div>
+
+        <p>جلسات تکمیل‌شده</p>
+
+        <div class="stat-value">
+            <h2 id="completedCount">۰</h2>
+        </div>
+
+        <div class="stat-bottom">
+            <span>جلسات به پایان رسیده</span>
+            <svg class="stat-sparkline" viewBox="0 0 120 35">
+                <path d="M2 28 C20 28, 22 20, 38 22 S58 10, 75 16 S100 8, 118 3"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Planned Sessions -->
+    <div class="stat-card planned-stat">
+        <div class="stat-top">
+            <div class="stat-icon">🎯</div>
+            <span class="stat-label">PLANNED</span>
+        </div>
+
+        <p>جلسات برنامه‌ریزی‌شده</p>
+
+        <div class="stat-value">
+            <h2 id="sessionCount">۰</h2>
+        </div>
+
+        <div class="stat-bottom">
+            <span>جلسات باقی‌مانده</span>
+            <svg class="stat-sparkline" viewBox="0 0 120 35">
+                <path d="M2 5 C18 12, 25 8, 40 17 S60 12, 77 21 S100 24, 118 30"/>
+            </svg>
+        </div>
+    </div>
+
+</div>
+
+
+        <div class="dashboard-grid">
+            <section class="panel dashboard-today-panel">
+                <div class="panel-heading">
+                    <h3>برنامه امروز</h3>
+                    <button class="text-btn" data-action="show-schedule">
+    مشاهده همه
+</button>
+                </div>
+                <div id="dashboardSchedule" class="empty-state">
+                    هنوز برنامه‌ای نساخته‌ای!
+                </div>
+            </section>
+
+            <section class="panel leaderboard-panel" dir="rtl" aria-labelledby="leaderboardHeading">
+                <div class="panel-heading leaderboard-heading">
+                    <div>
+                        <span class="eyebrow">STUDYMATE COMMUNITY</span>
+                        <h3 id="leaderboardHeading">برترین کاربران</h3>
+                    </div>
+                    <span class="leaderboard-top-badge">TOP 10</span>
+                </div>
+                <p class="leaderboard-caption">۱۰ کاربر با بالاترین درصد پیشرفت</p>
+                <div id="dashboardLeaderboard" class="leaderboard-list" aria-live="polite">
+                    <div class="leaderboard-loading">در حال دریافت رتبه‌بندی...</div>
+                </div>
+                <p class="leaderboard-footnote">پیشرفت بر اساس نسبت جلسات و وظایف تکمیل‌شده به کل موارد ثبت‌شده محاسبه می‌شود.</p>
+            </section>
+
+            <section
+    class="panel deadlines-panel dashboard-deadlines-card"
+    id="dashboardDeadlinesCard"
+    dir="rtl"
+    aria-labelledby="deadlinesHeading"
+    role="button"
+    tabindex="0"
+    aria-label="ورود به فهرست وظایف"
+>
+                <div class="panel-heading deadlines-heading">
+                    <div class="deadlines-title">
+                        <span class="eyebrow">UPCOMING DEADLINES</span>
+                        <h3 id="deadlinesHeading">لیست کارهای باقی مانده</h3>
+                    </div>
+
+                    <div class="deadlines-count" aria-label="تعداد کارهای باقی‌مانده">
+                        <strong id="dashboardDeadlineCount">۰</strong>
+                        <span>کار باقی‌مانده</span>
+                    </div>
+                </div>
+
+                <div id="dashboardDeadlines" class="dashboard-deadlines-list" aria-live="polite">
+                    <div class="deadlines-empty">
+                        <div class="deadlines-empty-icon" aria-hidden="true">🗓️</div>
+                        <p>هنوز کاری ثبت نکرده‌ای.</p>
+                        <small>تکالیف و کارهایت را به فهرست وظایف اضافه کن تا نزدیک‌ترین ددلاین‌ها اینجا نمایش داده شوند.</small>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Study Library Preview Slider -->
+        <section class="library-preview panel" aria-label="مقاله‌های پیشنهادی">
+            <div class="panel-heading library-preview-heading">
+                <div>
+                    <span class="eyebrow">STUDY LIBRARY</span>
+                    <h3>یادت نره یاد بگیری!</h3>
+                    <p>مطالعه کوتاه، ایده‌های بزرگتر برای یادگیری</p>
+                </div>
+                <a href="library.html"
+   class="library-view-all dashboard-library-link">
+    مشاهده همه مقاله‌ها ←
+</a>
+            </div>
+
+            <div class="library-slider">
+                <button class="library-slider-arrow" type="button" id="libraryPrev" aria-label="مقاله قبلی">‹</button>
+                <article class="library-feature" id="libraryFeature">
+                    <div class="library-feature-art" id="libraryFeatureArt" aria-hidden="true">📚</div>
+                    <div class="library-feature-copy">
+                        <span class="library-feature-category" id="libraryFeatureCategory">Study Techniques</span>
+                        <h4 id="libraryFeatureTitle">یادگیری فعال؛ فقط دوباره‌خوانی نکن!</h4>
+                        <p id="libraryFeatureDescription">با چند پرسش از خودت، اطلاعات را فعالانه از حافظه بازیابی کن.</p>
+                        <div class="library-feature-bottom">
+                            <span id="libraryFeatureTime">۴ دقیقه مطالعه</span>
+                            <a id="libraryFeatureLink"
+   class="dashboard-article-read"
+   href="library.html?article=active-recall">
+    خواندن مقاله <span>←</span>
+</a>
+                        </div>
+                    </div>
+                </article>
+                <button class="library-slider-arrow" type="button" id="libraryNext" aria-label="مقاله بعدی">›</button>
+            </div>
+            <div class="library-slider-dots" id="librarySliderDots" aria-label="انتخاب مقاله"></div>
+        </section>
+
+    </section>
+
+
+    <!-- Planner -->
+    <section class="page" id="planner">
+
+        <div class="page-title" dir="rtl">
+            <span class="eyebrow">برنامه‌ریز شخصی</span>
+            <h1>برنامه مطالعاتی خودت را بساز</h1>
+            <p>اطلاعات زیر را وارد کن تا برنامه متناسب با زمانت ساخته شود.</p>
+        </div>
+
+        <div class="form-panel">
+
+            <div class="form-section">
+                <h3><span>01</span> زمان‌های آزاد من</h3>
+                <p class="hint" >بازه‌های زمانی که امکان مطالعه داری را وارد کن</p>
+
+                <div id="freeSlots">
+                    <div class="slot-row">
+                        <div class="field">
+                            <label>از ساعت</label>
+                            <input type="time" class="slot-start" value="08:00">
+                        </div>
+                        <div class="field">
+                            <label>تا ساعت</label>
+                            <input type="time" class="slot-end" value="12:00">
+                        </div>
+                        <button type="button" class="remove-btn" data-action="remove-row">×</button>
+                    </div>
+
+                    <div class="slot-row">
+                        <div class="field">
+                            <label>از ساعت</label>
+                            <input type="time" class="slot-start" value="16:00">
+                        </div>
+                        <div class="field">
+                            <label>تا ساعت</label>
+                            <input type="time" class="slot-end" value="20:00">
+                        </div>
+                        <button type="button" class="remove-btn" data-action="remove-row">×</button>
+                    </div>
+                </div>
+
+                <button type="button" class="outline-btn" data-action="add-slot">
+    + افزودن بازه زمانی
+</button>
+            </div>
+
+            <div class="form-section">
+                <h3><span>02</span> درس‌ها و موضوعات مطالعاتی</h3>
+                <p class="hint">برای هر درس، زمان مورد نیاز و اولویت را مشخص کن.</p>
+
+                <div class="subject-header">
+                    <span>نام درس یا موضوع</span>
+                    <span>زمان مورد نیاز (دقیقه)</span>
+                    <span>اولویت</span>
+                </div>
+
+                <div id="subjects">
+                    <div class="subject-row">
+                        <input class="subject-name" placeholder="مثلاً ریاضی" value="ریاضی">
+                        <input class="subject-duration" type="number" inputmode="numeric" min="5" step="5" value="120">
+                        <select class="subject-priority">
+                            <option value="3">زیاد</option>
+                            <option value="2" selected>متوسط</option>
+                            <option value="1">کم</option>
+                        </select>
+                        <button class="remove-btn" data-action="remove-row">×</button>
+                    </div>
+
+                    <div class="subject-row">
+                        <input class="subject-name" placeholder="نام درس" value="فیزیک">
+                        <input class="subject-duration" type="number" min="5" step="5" value="90">
+                        <select class="subject-priority">
+                            <option value="3">زیاد</option>
+                            <option value="2">متوسط</option>
+                            <option value="1">کم</option>
+                        </select>
+                        <button class="remove-btn" data-action="remove-row">×</button>
+                    </div>
+
+                    <div class="subject-row">
+                        <input class="subject-name" placeholder="نام درس" value="ادبیات">
+                        <input class="subject-duration" type="number" min="5" step="5" value="60">
+                        <select class="subject-priority">
+                            <option value="3">زیاد</option>
+                            <option value="2">متوسط</option>
+                            <option value="1">کم</option>
+                        </select>
+                        <button class="remove-btn" data-action="remove-row">×</button>
+                    </div>
+                </div>
+
+                <button class="outline-btn" data-action="add-subject">
+    + افزودن درس جدید
+</button>
+            </div>
+
+            <div class="form-section">
+                <h3><span>03</span> تنظیمات جلسات مطالعه</h3>
+
+                <div class="settings-grid">
+                    <div class="field">
+                        <label>حداکثر زمان هر جلسه مطالعه (دقیقه)</label>
+                        <input type="number" id="maxSession" value="60" min="15" step="5" max="240">
+                    </div>
+
+                    <div class="field">
+                        <label>زمان استراحت بین جلسات (دقیقه)</label>
+                        <input type="number" id="breakTime" value="15" min="5" step="5" max="120">
+                    </div>
+
+                    <div class="field">
+                        <label>مدت استراحت طولانی بعد از چند جلسه</label>
+                        <input type="number" id="longBreakAfter" value="3" min="1" max="20">
+                    </div>
+
+                    <div class="field">
+                        <label>مدت استراحت طولانی (دقیقه)</label>
+                        <input type="number" id="longBreak" value="30" min="5" step="5">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+    <h3><span>04</span> تاریخ برنامه</h3>
+
+    <div class="field calendar-field">
+        <label>روز مورد نظر</label>
+
+        <div class="custom-calendar" data-calendar="studyDate">
+            <button type="button" class="calendar-trigger"
+                    data-calendar-toggle="studyDate">
+                <span class="calendar-icon">▦</span>
+                <span class="calendar-selected-date">انتخاب تاریخ</span>
+                <span class="calendar-arrow">⌄</span>
+            </button>
+
+            <div class="calendar-popup" id="studyDateCalendar">
+                <div class="calendar-header">
+                    <button type="button" data-calendar-prev="studyDate">‹</button>
+                    <strong class="calendar-month"></strong>
+                    <button type="button" data-calendar-next="studyDate">›</button>
+                </div>
+
+                <div class="calendar-weekdays"></div>
+                <div class="calendar-days"></div>
+
+                <div class="calendar-footer">
+                    <span class="calendar-legend-dot"></span>
+                    جلسه برنامه‌ریزی‌شده
+                </div>
+            </div>
+        </div>
+
+        <input type="date" id="studyDate" class="calendar-native-input">
+    </div>
+</div>
+
+            <button class="primary-btn generate-btn" data-action="generate-plan">
+    ساخت برنامه مطالعاتی من
+</button>
+            <p id="plannerMessage" class="message"></p>
+
+        </div>
+    </section>
+
+
+    <!-- Schedule -->
+    <section class="page" id="schedule">
+
+        <div class="page-title">
+            <span class="eyebrow">برنامه شخصی تو</span>
+            <h1>برنامه مطالعاتی من </h1>
+            <p>جلسه مورد نظر را انتخاب کن و تایمر آن را شروع کن.</p>
+        </div>
+        <div class="field schedule-date-field calendar-field">
+    <label>انتخاب روز برنامه</label>
+
+    <div class="custom-calendar" data-calendar="scheduleDate">
+        <button type="button" class="calendar-trigger"
+                data-calendar-toggle="scheduleDate">
+            <span class="calendar-icon">▦</span>
+            <span class="calendar-selected-date">انتخاب تاریخ</span>
+            <span class="calendar-arrow">⌄</span>
+        </button>
+
+        <div class="calendar-popup" id="scheduleDateCalendar">
+            <div class="calendar-header">
+                <button type="button" data-calendar-prev="scheduleDate">‹</button>
+                <strong class="calendar-month"></strong>
+                <button type="button" data-calendar-next="scheduleDate">›</button>
+            </div>
+
+            <div class="calendar-weekdays"></div>
+            <div class="calendar-days"></div>
+
+            <div class="calendar-footer">
+                <span class="calendar-legend-dot"></span>
+                جلسه برنامه‌ریزی‌شده
+            </div>
+        </div>
+    </div>
+
+    <input type="date" id="scheduleDate" class="calendar-native-input">
+</div>
+        <div class="schedule-layout">
+
+            <div class="panel schedule-panel">
+                <div class="panel-heading">
+                    <h3>جلسات امروز</h3>
+                    <span class="status-badge">برنامه فعال</span>
+                </div>
+                <div id="scheduleList" class="empty-state">
+                    هنوز برنامه‌ای ایجاد نشده است.
+                </div>
+                
+            </div>
+
+            <div class="panel timer-panel">
+                <span class="eyebrow">تایمر مطالعه</span>
+                <h3 id="timerSubject">یک جلسه انتخاب کن</h3>
+
+                <div class="timer-circle">
+                    <div>
+                        <strong id="timerDisplay">00:00</strong>
+                        <span id="timerStatus">آماده شروع</span>
+                    </div>
+                </div>
+
+               <div class="timer-buttons">
+    <button class="primary-btn" id="timerStart" data-action="start-timer">
+        شروع
+    </button>
+
+    <button class="outline-btn" data-action="pause-timer">
+        توقف
+    </button>
+
+    <button class="outline-btn" data-action="reset-timer">
+        بازنشانی
+    </button>
+
+    <button class="skip-session-btn" data-action="skip-session">
+        تکمیل شده
+    </button>
+</div>
+
+                <p class="timer-note" id="timerNote">برای شروع، یک جلسه از برنامه انتخاب کن.</p>
+            </div>
+
+        </div>
+    </section>
+    <!-- Study Calendar -->
+<section class="page" id="calendar" dir="rtl">
+
+    <div class="page-title">
+        <span class="eyebrow">STUDY PLANNER</span>
+        <h1>تقویم مطالعه من</h1>
+        <p>تمام جلسات مطالعاتی خودت را در یک نگاه ببین.</p>
+    </div>
+
+    <div class="panel study-calendar-panel">
+
+        <div class="study-calendar-toolbar">
+
+            <div class="study-calendar-navigation">
+                <button type="button" class="outline-btn" data-action="calendar-prev">
+    ‹
+</button>
+
+                <button type="button" class="outline-btn" data-action="calendar-next">
+    ›
+</button>
+
+                <button type="button" class="outline-btn" data-action="calendar-today">
+    امروز
+</button>
+            </div>
+
+            <h2 id="studyCalendarTitle">تقویم مطالعه</h2>
+
+            <div class="study-calendar-views">
+                <button type="button" class="calendar-view-btn active"
+        data-calendar-view="month"
+        data-action="calendar-view"
+        data-view="month">
+    ماه
+</button>
+
+<button type="button" class="calendar-view-btn"
+        data-calendar-view="week"
+        data-action="calendar-view"
+        data-view="week">
+    هفته
+</button>
+
+<button type="button" class="calendar-view-btn"
+        data-calendar-view="day"
+        data-action="calendar-view"
+        data-view="day">
+    روز
+</button>
+            </div>
+
+        </div>
+
+        <div class="study-calendar-weekdays">
+
+    <button type="button" data-weekday-offset="0">دوشنبه</button>
+    <button type="button" data-weekday-offset="1">سه‌شنبه</button>
+    <button type="button" data-weekday-offset="2">چهارشنبه</button>
+    <button type="button" data-weekday-offset="3">پنجشنبه</button>
+    <button type="button" data-weekday-offset="4">جمعه</button>
+    <button type="button" data-weekday-offset="5">شنبه</button>
+    <button type="button" data-weekday-offset="6">یکشنبه</button>
+
+</div>
+
+        <div id="studyCalendarContent"
+             class="study-calendar-content">
+
+            <div class="empty-state">
+                در حال دریافت برنامه‌ها...
+            </div>
+
+        </div>
+
+        <div class="study-calendar-legend">
+            <span><i class="legend-dot planned"></i> برنامه‌ریزی‌شده</span>
+            <span><i class="legend-dot completed"></i> تکمیل‌شده</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- AI Chat -->
+    <section class="page" id="chat">
+
+        <div class="page-title">
+            <span class="eyebrow">مشاور هوشمند</span>
+            <h1>با مشاور مطالعاتی خودت صحبت کن </h1>
+            <p>درباره روش مطالعه، برنامه‌ریزی و مدیریت زمان سؤال بپرس.</p>
+        </div>
+
+        <div class="chat-panel">
+
+            <div class="chat-header">
+                <div class="ai-avatar">AI</div>
+                <div>
+                    <h3>StudyMate AI</h3>
+                    <span class="online">● آماده پاسخگویی</span>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="chat-message bot">
+                    سلام! 👋 من مشاور مطالعاتی تو هستم.
+                    <br>
+                    می‌تونم در برنامه‌ریزی، مدیریت زمان، روش مطالعه و رفع عقب‌افتادگی درسی کمکت کنم.
+                    <br>
+                    امروز دوست داری درباره چی صحبت کنیم؟
+                </div>
+            </div>
+
+            <div class="suggestions">
+                <div class="suggestions">
+    <button type="button"
+            data-action="quick-message"
+            data-message="چطور تمرکزم را بیشتر کنم؟">
+        افزایش تمرکز
+    </button>
+
+    <button type="button"
+            data-action="quick-message"
+            data-message="چطور برای امتحانات برنامه‌ریزی کنم؟">
+        برنامه امتحانات
+    </button>
+
+    <button type="button"
+            data-action="quick-message"
+            data-message="برای درس‌های عقب افتاده چه کار کنم؟">
+        رفع عقب‌افتادگی
+    </button>
+</div>
+            </div>
+
+            <form class="chat-input" id="chatForm">
+                <input id="chatInput" placeholder="پیامت رو اینجا بنویس..." autocomplete="off">
+                <button type="submit">➤</button>
+            </form>
+
+        </div>
+
+        <p class="chat-disclaimer">
+            نسخه فعلی چت نمایشی است و برای دریافت پاسخ واقعی باید به API هوش مصنوعی متصل شود.
+        </p>
+    </section>
+
+
+    <!-- To-do list -->
+    <section class="page" id="tasks" dir="rtl">
+        <div class="page-title">
+            <span class="eyebrow">TASK MANAGEMENT</span>
+            <h1>فهرست وظایف من</h1>
+            <p>تکالیف و کارهایت را ثبت کن و ددلاین‌ها را از دست نده.</p>
+        </div>
+
+        <div class="tasks-layout">
+            <form class="panel task-form" id="taskForm">
+                <div class="panel-heading">
+                    <h3 id="taskFormHeading">افزودن کار جدید</h3>
+                    <span class="task-form-icon">✦</span>
+                </div>
+                <input type="hidden" id="taskId">
+                <div class="field">
+                    <label for="taskTitle">عنوان کار</label>
+                    <input id="taskTitle" type="text" maxlength="100" placeholder="مثلاً: تحویل پروژه طراحی دیجیتال" required>
+                </div>
+                <div class="field">
+                    <label for="taskDescription">توضیحات (اختیاری)</label>
+                    <textarea id="taskDescription" rows="3" maxlength="500" placeholder="جزئیات یا نکاتی که باید یادت بماند..."></textarea>
+                </div>
+                <div class="task-form-row">
+                    <div class="field">
+                        <label for="taskPriority">اولویت</label>
+                        <select id="taskPriority" required>
+                            <option value="high">زیاد</option>
+                            <option value="medium" selected>متوسط</option>
+                            <option value="low">کم</option>
+                        </select>
+                    </div>
+                    <div class="field calendar-field">
+    <label for="taskDeadline">تاریخ تحویل</label>
+
+    <div class="custom-calendar" data-calendar="taskDeadline">
+        <button type="button"
+                class="calendar-trigger"
+                data-calendar-toggle="taskDeadline">
+
+            <span class="calendar-icon">▦</span>
+            <span class="calendar-selected-date">انتخاب تاریخ</span>
+            <span class="calendar-arrow">⌄</span>
+        </button>
+
+        <div class="calendar-popup" id="taskDeadlineCalendar">
+
+            <div class="calendar-header">
+                <button type="button"
+                        data-calendar-prev="taskDeadline">‹</button>
+
+                <strong class="calendar-month"></strong>
+
+                <button type="button"
+                        data-calendar-next="taskDeadline">›</button>
+            </div>
+
+            <div class="calendar-weekdays"></div>
+            <div class="calendar-days"></div>
+
+        </div>
+    </div>
+
+    <input
+        type="date"
+        id="taskDeadline"
+        class="calendar-native-input"
+        required
+    >
+</div>
+                </div>
+                <div class="task-form-actions">
+                    <button class="primary-btn" type="submit" id="saveTaskButton">ثبت کار</button>
+                    <button class="outline-btn" type="button" id="cancelTaskEdit" hidden>لغو ویرایش</button>
+                </div>
+                <p class="task-form-message" id="taskFormMessage" role="status"></p>
+            </form>
+
+            <section class="panel task-list-panel">
+                <div class="panel-heading task-list-heading">
+                    <div>
+                        <span class="eyebrow">YOUR TASKS</span>
+                        <h3>کارهای ثبت‌شده</h3>
+                    </div>
+                    <span class="task-total" id="taskTotal">۰ کار</span>
+                </div>
+                <div class="task-filters">
+                    <button type="button" class="task-filter active" data-filter="all">همه</button>
+                    <button type="button" class="task-filter" data-filter="pending">انجام‌نشده</button>
+                    <button type="button" class="task-filter" data-filter="completed">انجام‌شده</button>
+                </div>
+                <div id="tasksList" class="tasks-list" aria-live="polite">
+                    <div class="deadlines-empty"><div class="deadlines-empty-icon">📝</div><p>هنوز کاری ثبت نکرده‌ای.</p></div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>StudyMate</h3>
+    <p>با برنامه‌ریزی درست، به اهداف بزرگت برس.</p>
+    
+    <h4>powerd by Elina Ramezanian</h4>
+    <a href="about.html" class="about-footer-link">
+    About StudyMate
+</a>
+</footer> 
+
+
+<script type="module" src="/src/page-effects.js"></script>
+<script type="module" src="/src/study-slider.js"></script>
+
+
+    <script src="/src/main.js"></script>
+  </body>
+</html>

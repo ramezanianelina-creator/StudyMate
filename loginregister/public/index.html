@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورود | StudyMate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/loginregister/public/css/style.css">
+<script src="/loginregister/public/js/auth.js" defer></script>
+</head>
+<body>
+  <main class="auth-layout">
+    <section class="welcome-panel">
+      <div class="brand"><span class="brand-mark">S</span><span>StudyMate</span></div>
+      <div class="welcome-copy">
+        <span class="eyebrow">به جمع ما خوش آمدید</span>
+        <h1>خوشحالیم<br>دوباره می‌بینیمت.</h1>
+        <p>وارد حساب کاربری خود شوید و مسیرتان را ادامه دهید.</p>
+      </div>
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <span class="panel-note">یک تجربه ساده، امن و دلنشین</span>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-wrap">
+        <div class="mobile-brand brand"><span class="brand-mark">S</span><span>StudyMate</span></div>
+        <span class="eyebrow purple-text">حساب کاربری</span>
+        <h2>ورود به حساب</h2>
+        <p class="form-description">اطلاعات حساب خود را وارد کنید.</p>
+
+        <form id="loginForm" class="auth-form">
+          <label for="email">آدرس ایمیل</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+          <label for="password">رمز عبور</label>
+          <div class="password-field">
+            <input id="password" name="password" type="password" placeholder="رمز عبور خود را وارد کنید" autocomplete="current-password" required>
+            <button class="toggle-password" type="button" data-toggle="password" aria-label="نمایش رمز عبور">نمایش</button>
+          </div>
+          <div class="form-row">
+            <span class="muted small">حداقل ۸ کاراکتر</span>
+            <a href="#" class="text-link" id="forgotLink">رمز عبور را فراموش کرده‌اید؟</a>
+          </div>
+          <button class="primary-btn" type="submit">ورود به حساب <span>←</span></button>
+          <p class="message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="switch-text">حساب کاربری ندارید؟ <a href="/loginregister/public/register.html">ثبت‌نام کنید</a></p>
+        <p class="legal">با ورود به سایت، شرایط استفاده و حریم خصوصی را می‌پذیرید.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

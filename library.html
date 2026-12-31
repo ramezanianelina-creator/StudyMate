@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Library | StudyMate</title>
+   
+    
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="library-body" style=" overflow-x: hidden;">
+    <header class="header library-header" style="height: 90px;position: sticky;
+    top: 0px; z-index: 999;">
+        <a class="library-brand" href="index.html" aria-label="بازگشت به StudyMate">
+            <span class="brand-icon"><img src="/src/assets/notebook-svgrepo-com.svg" alt="" style="margin-right: -35px;"></span>
+            <span><strong>StudyMate</strong><small>دستیار هوشمند مطالعه</small></span>
+        </a>
+        <div class="library-header-actions">
+            <a href="index.html" class="library-back-link"> بازگشت به داشبورد</a>
+        </div>
+    </header>
+
+    <main class="library-container" style="position: sticky; top: 90px;">
+        <section class="library-hero">
+            <span class="eyebrow">A LITTLE KNOWLEDGE GOES A LONG WAY</span>
+            <h1>Study <span>Library</span></h1>
+            <p>ایده‌ها و روش‌های علمی و کاربردی برای مطالعه بهتر، تمرکز بیشتر و مراقبت از خودت.</p>
+            <div class="library-hero-meta">
+                <span>📖 مقاله‌های کوتاه و کاربردی</span>
+                <span>🔎 همراه با منبع معتبر</span>
+            </div>
+        </section>
+
+        <section class="library-toolbar" aria-label="جست‌وجو و دسته‌بندی مقاله‌ها">
+            <label class="library-search">
+                <span>⌕</span>
+                <input id="articleSearch" type="search" placeholder="دنبال چه موضوعی می‌گردی؟" autocomplete="off">
+            </label>
+            <div class="library-filters" id="categoryFilters">
+                <button class="library-filter active" type="button" data-category="all">همه مقاله‌ها</button>
+                <button class="library-filter" type="button" data-category="study">روش مطالعه</button>
+                <button class="library-filter" type="button" data-category="focus">تمرکز و بهره‌وری</button>
+                <button class="library-filter" type="button" data-category="wellbeing">سلامت و یادگیری</button>
+            </div>
+        </section>
+
+        <section class="library-content">
+            <div class="library-results-heading">
+                <div>
+                    <span class="eyebrow">THE READING CORNER</span>
+                    <h2 id="resultsTitle">مقاله‌های منتخب</h2>
+                </div>
+                <span id="articleCount" class="library-count"></span>
+            </div>
+
+            <div class="library-grid" id="articleGrid" aria-live="polite"></div>
+            <div class="library-empty" id="emptyState" hidden>
+                <span>🔎</span>
+                <h3>مقاله‌ای پیدا نشد</h3>
+                <p>عبارت جست‌وجو یا دسته‌بندی را تغییر بده.</p>
+            </div>
+        </section>
+
+        <section class="library-reader panel" id="articleReader" hidden>
+            <button type="button" class="reader-back" id="readerBack"> بازگشت به مقاله‌ها</button>
+            <div id="readerContent"></div>
+        </section>
+
+        </main>
+
+<footer class="library-footer" style="text-align: center;">
+    <p>StudyMate · Learn a little, grow a lot.</p>
+    <a href="index.html">بازگشت به داشبورد</a>
+</footer>
+    
+<script type="module" src="/src/page-effects.js"></script>
+<script src="/src/library.js"></script>
+
+
+</body>
+</html>

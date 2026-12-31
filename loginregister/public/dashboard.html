@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پنل کاربری | StudyMate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/loginregister/public/css/style.css">
+  <script src="/loginregister/public/js/auth.js" defer></script>
+</head>
+<body class="dashboard-body">
+  <header class="topbar">
+    <a class="brand dark-brand" href="/"><span class="brand-mark">S</span><span>Studymate</span></a>
+    <button class="outline-btn" id="logoutBtn">خروج از حساب</button>
+  </header>
+  <main class="dashboard-card">
+    <div class="dashboard-icon">✓</div>
+    <span class="eyebrow purple-text">ورود موفقیت‌آمیز</span>
+    <h1>سلام <span id="userName">کاربر</span>!</h1>
+    <p>به پنل کاربری خود خوش آمدید.</p>
+    <div class="profile-info">
+      <span>ایمیل حساب</span>
+      <strong id="userEmail">در حال بارگذاری...</strong>
+    </div>
+    <p class="message" id="dashboardMessage" role="status"></p>
+  </main>
+</body>
+</html>

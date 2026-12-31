@@ -1,0 +1,49 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" fill="none">
+  <!-- Desk shadow -->
+  <ellipse cx="320" cy="390" rx="245" ry="22" fill="#713B4B" opacity=".12"></ellipse>
+
+  <!-- Chair -->
+  <rect x="235" y="235" width="170" height="130" rx="32" fill="#DDAEAD"></rect>
+  <rect x="250" y="250" width="140" height="105" rx="24" fill="#F7EEE5"></rect>
+  <path d="M260 360V390M380 360V390" stroke="#713B4B" stroke-width="9" stroke-linecap="round"></path>
+
+  <!-- Desk legs -->
+  <path d="M145 280L130 380M495 280L510 380" stroke="#A65F70" stroke-width="13" stroke-linecap="round"></path>
+
+  <!-- Desk top -->
+  <rect x="75" y="245" width="490" height="35" rx="12" fill="#A65F70"></rect>
+  <rect x="85" y="250" width="470" height="9" rx="4" fill="#DDAEAD"></rect>
+
+  <!-- Books -->
+  <rect x="120" y="190" width="115" height="50" rx="5" fill="#713B4B"></rect>
+  <rect x="128" y="195" width="100" height="8" rx="3" fill="#DDAEAD"></rect>
+  <rect x="130" y="207" width="95" height="33" rx="3" fill="#F7EEE5"></rect>
+
+  <rect x="135" y="155" width="105" height="35" rx="5" fill="#DDAEAD"></rect>
+  <path d="M145 165H225M145 175H215" stroke="#A65F70" stroke-width="3"></path>
+
+  <!-- Lamp -->
+  <path d="M405 240L430 145L465 145" stroke="#713B4B" stroke-width="9" stroke-linecap="round"></path>
+  <path d="M410 240H475" stroke="#713B4B" stroke-width="8" stroke-linecap="round"></path>
+  <path d="M415 140L445 85L500 110L470 160Z" fill="#DDAEAD" stroke="#713B4B" stroke-width="5" stroke-linejoin="round"></path>
+  <ellipse cx="458" cy="145" rx="19" ry="5" fill="#F7EEE5"></ellipse>
+  <circle cx="430" cy="240" r="10" fill="#713B4B"></circle>
+
+  <!-- Pencil cup -->
+  <path d="M290 190H350L343 245H297Z" fill="#DDAEAD" stroke="#713B4B" stroke-width="4"></path>
+  <path d="M300 190L290 145M315 190L320 135M335 190L350 145" stroke="#A65F70" stroke-width="7" stroke-linecap="round"></path>
+  <path d="M290 145L285 132L296 140M320 135L315 122L325 130M350 145L355 132L344 140" fill="#713B4B"></path>
+
+  <!-- Small decoration -->
+  <circle cx="375" cy="220" r="13" fill="#F7EEE5" stroke="#A65F70" stroke-width="4"></circle>
+  <path d="M370 220H380M375 215V225" stroke="#A65F70" stroke-width="3" stroke-linecap="round"></path>
+
+  <!-- Drawer -->
+  <rect x="255" y="280" width="130" height="65" rx="8" fill="#DDAEAD"></rect>
+  <rect x="305" y="305" width="30" height="7" rx="3.5" fill="#713B4B"></rect>
+
+  <!-- Stars -->
+  <path d="M95 110L101 125L116 131L101 137L95 152L89 137L74 131L89 125Z" fill="#DDAEAD"></path>
+  <path d="M535 185L540 196L551 201L540 206L535 217L530 206L519 201L530 196Z" fill="#A65F70"></path>
+</svg>

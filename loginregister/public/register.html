@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ثبت‌نام | StudyMate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/loginregister/public/css/style.css">
+<script src="/loginregister/public/js/auth.js" defer></script>
+</head>
+<body>
+  <main class="auth-layout">
+    <section class="welcome-panel">
+      <div class="brand"><span class="brand-mark">S</span><span>StudyMate</span></div>
+      <div class="welcome-copy">
+        <span class="eyebrow">شروع یک مسیر تازه</span>
+        <h1>به دنیای<br>ما بپیوندید.</h1>
+        <p>در چند قدم کوتاه حساب خود را بسازید.</p>
+      </div>
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <span class="panel-note">از همین‌جا شروع کنید</span>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-wrap">
+        <div class="mobile-brand brand"><span class="brand-mark">S</span><span>StudyMate</span></div>
+        <span class="eyebrow purple-text">عضویت در StudyMate</span>
+        <h2>ساخت حساب کاربری</h2>
+        <p class="form-description">اطلاعات زیر را برای ثبت‌نام وارد کنید.</p>
+
+        <form id="registerForm" class="auth-form">
+          <label for="name">نام و نام خانوادگی</label>
+          <input id="name" name="name" type="text" placeholder="الینا رمضانیان" autocomplete="name" minlength="2" maxlength="60" required>
+          <label for="email">آدرس ایمیل</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+          <label for="password">رمز عبور</label>
+          <div class="password-field">
+            <input id="password" name="password" type="password" placeholder="حداقل ۸ کاراکتر" autocomplete="new-password" minlength="8" required>
+            <button class="toggle-password" type="button" data-toggle="password" aria-label="نمایش رمز عبور">نمایش</button>
+          </div>
+          <label for="confirmPassword">تکرار رمز عبور</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" placeholder="رمز عبور را دوباره وارد کنید" autocomplete="new-password" required>
+          <button class="primary-btn" type="submit">ایجاد حساب <span>←</span></button>
+          <p class="message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="switch-text">قبلاً ثبت‌نام کرده‌اید؟ <a href="/loginregister/public/index.html">وارد شوید</a></p>
+        <p class="legal">اطلاعات شما برای ساخت حساب کاربری استفاده می‌شود.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
